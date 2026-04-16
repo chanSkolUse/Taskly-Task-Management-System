@@ -7,11 +7,13 @@ public class Note {
     private String dateCreated;
     private String dateModified;
 
-    public Note(String title, String content) {
+    public Note() {}
+
+    public Note(String title, String content, String dateCreated, String dateModified) {
         this.title = title;
         this.content = content;
-        this.dateCreated = java.time.LocalDate.now().toString();
-        this.dateModified = java.time.LocalDate.now().toString();
+        this.dateCreated = dateCreated;
+        this.dateModified = dateModified;
     }
 
     public String getTitle() {return title;}

@@ -12,15 +12,17 @@ public class Task {
     private String dateCreated;
 
 
-    public Task(String description, String title, String deadline, String status, boolean isCompleted) {
+    //for loading tasks from a file
+    public Task(String title, String description, String dateCreated,
+                String deadline, String status, boolean isCompleted) {
+
         this.description = description;
         this.title = title;
-        this.dateCreated = java.time.LocalDate.now().toString();
+        this.dateCreated = dateCreated;
         this.isCompleted = isCompleted;
         this.deadline = deadline;
         this.status = status;
     }
-
     public Task() {}
 
     //task ID
@@ -51,7 +53,7 @@ public class Task {
     public String getStartDate(){return startDate;}
     public void setStartDate(String startDate){}
 
-    public String isCompleted() {
+    public String isComplete() {
         if(markAsCompleted()){
             return "Task Completed";
         }else{
