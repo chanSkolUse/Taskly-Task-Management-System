@@ -1,0 +1,57 @@
+ID:c9d9bd16-4e88-4742-a87e-2e43c8189736
+TITLE:Features
+COLOR:#E0B8E0
+CREATED:2026-04-19 15:30:09
+MODIFIED:2026-04-22 23:57:49
+CONTENT:
+- use Hashmap for the systems data stucture,
+- for the note, move the notes to the left. see the attached for sample
+- remove the add button of the task service bellow in both today and inbox
+- when a task is created in the "Today", add the task to the inbox as well
+- for the note editor panel, make the text editor of the  content wider than the text box of the title
+- in the note editor panel, add tools such as bold font, default font, bullet, font size modifier, and more.
+- theres an error in the today panel, the task won't display in the panel once you add another task
+- if the task or the note is found when searching it, make it a button that moves to the other panel and highlights the task or the notes that you searched. 
+
+Version 2
+• reset the text inside the text box entry, once you move to the other panels
+• move to the note editor panel directly once you create a new note
+• create another sidebar that slides at the right side, showing the details of the task and can modify it 
+• create a error handling and validation throughout the system
+• Create more color selection for the notes
+• display a "Search Tasks" in the search task panel in the center of the panel and remove it when you start searching, and same goes to search note panel, display a "Search Notes" for the note panel
+• in today panel, display a "No task for today", if there are no task under the today section
+
+version 3
+• once the user creates a new note, direct it to the editNotePanel directly
+• for the note color, allow the user to customize and select a color personaly.
+• once the task is completed create a new section for the completed tasks
+• make a various category sections for the tasks and allow the users to create and personalise a category for the tasks
+END_CONTENT
+
+ID:b982b0b2-d9f3-4ba4-a7f5-23ae69db7e8a
+TITLE:Bake a cake
+COLOR:#A0A0C8
+CREATED:2026-04-19 22:17:02
+MODIFIED:2026-04-21 18:36:01
+CONTENT:
+Ingredients Needed:
+• Eggs
+• flour
+• baking soda
+• yeast 1kg
+
+Procedure
+• mix the ingredients
+•  cook in the oven for 230 degrees in 1hr and 30 min
+END_CONTENT
+
+ID:d659f242-a67f-46c0-b261-56d3b4664b33
+TITLE:wowowow
+COLOR:#B0B0B0
+CREATED:2026-04-21 19:13:15
+MODIFIED:2026-04-21 19:13:15
+CONTENT:
+wowowin
+END_CONTENT
+
